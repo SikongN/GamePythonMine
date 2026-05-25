@@ -24,9 +24,9 @@ jobs:
       run: |
         pip install ursina pyinstaller
     
-    - name: Build with PyInstaller
+    - name: Build game
       run: |
-        pyinstaller --onefile --windowed --name "MinecraftGame" --target-architecture arm64 main.py
+        pyinstaller --onefile --windowed --name "MinecraftGame" --target-architecture x86_64 main.py
     
     - name: Upload Artifact
       uses: actions/upload-artifact@v4
