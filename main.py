@@ -1,3 +1,7 @@
+from panda3d.core import loadPrcFileData
+loadPrcFileData('', 'gl-version 3 3')
+loadPrcFileData('', 'gl-check-errors #f')
+
 from ursina import *
 from ursina.prefabs.first_person_controller import FirstPersonController
 from ursina import Ursina, build
